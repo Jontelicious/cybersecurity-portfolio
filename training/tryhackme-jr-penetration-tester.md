@@ -1,6 +1,6 @@
 # TryHackMe — Jr Penetration Tester (In progress)
 
-**Last verified progress: 17% · 11 November 2026**
+**Last verified progress: 21% · 1 December 2026**
 
 [TryHackMe profile](https://tryhackme.com/p/macfarlane.jonathan) · [Completed Cyber Security 101 learning path](../certifications/tryhackme-cyber-security-101.md)
 
@@ -8,7 +8,7 @@
 
 | Item | Status | Evidence date |
 | --- | --- | --- |
-| Overall Jr Penetration Tester learning path | **17% complete** | 2026-11-11 |
+| Overall Jr Penetration Tester learning path | **21% complete** | 2026-12-01 |
 | Start Your Cyber Security Journey | **Completed** | 2026-10-28 |
 | Guided Pentest: Web | **Completed** | 2026-10-28 |
 | Guided Pentest: Infrastructure | **Completed** | 2026-10-28 |
@@ -22,8 +22,11 @@
 | Protocols and Servers 2 | **Last observed 10% in progress; latest state not shown** | 2026-11-06 |
 | Network Reconnaissance | **Passive Reconnaissance, Active Reconnaissance, Protocols and Servers complete** | 2026-11-06 |
 | Nmap Live Host Discovery | **Completed** | 2026-11-11 |
-| Nmap Basic Port Scans | **In progress — 5%** | 2026-11-11 |
+| Nmap Basic Port Scans | **Last observed 5% in progress; latest state not shown** | 2026-11-11 |
 | Nmap Advanced Port Scans / Nmap Post Port Scans | **Not confirmed complete** | 2026-11-11 |
+| Web Application Security Fundamentals | **In progress** | 2026-12-01 |
+| Walking An Application | **18% in progress** | 2026-12-01 |
+| Content Discovery / Modern Web Stacks / Web Server Attacks - I and II | **Not confirmed complete** | 2026-12-01 |
 
 ## Progress history
 
@@ -35,10 +38,11 @@
 | 2026-11-04 | **12%** | Penetration Testing Frameworks, Topic Transition Recap, and Passive Reconnaissance complete; Active Reconnaissance 7% in progress |
 | 2026-11-06 | **14%** | Active Reconnaissance and Protocols and Servers complete; Protocols and Servers 2 observed at 10% |
 | 2026-11-11 | **17%** | Nmap Live Host Discovery complete; Nmap Basic Port Scans at 5%; other Nmap rooms not verified complete |
+| 2026-12-01 | **21%** | Web Application Security Fundamentals; Walking An Application at 18%; earlier sections collapsed, individual completion states not newly verified |
 
 ## Next learning steps
 
-Continue **Nmap Basic Port Scans**, focusing on TCP connect, TCP SYN and UDP scanning before advanced scans and service detection. Protocols and Servers 2 was last observed at 10% on November 6; the November 11 screenshot does not establish its latest status. Nmap Live Host Discovery is verified complete. Homelab practice is documented separately from TryHackMe room completion.
+Continue **Walking An Application**, focusing on manual web application review using browser developer tools in authorized labs, then proceed to Content Discovery. Recheck previously outstanding Network Reconnaissance and Nmap room statuses separately: the December 1 screenshot shows those sections collapsed and does not establish their individual completion. Nmap Live Host Discovery remains verified complete from November 11. Homelab practice is documented separately from TryHackMe room completion.
 
 ## Evidence and reporting boundaries
 
