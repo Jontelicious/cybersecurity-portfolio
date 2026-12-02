@@ -84,7 +84,7 @@ The evaluation demonstrated how passing tests can coexist with defects and why i
 I am studying cybersecurity and penetration testing in Sweden. The repository documents practical work alongside structured training.
 
 - **[TryHackMe — Cyber Security 101](certifications/tryhackme-cyber-security-101.md):** Completed on 22 October 2026, with 45 hours and 23 minutes recorded on the completion certificate.
-- **[TryHackMe — Jr Penetration Tester](training/tryhackme-jr-penetration-tester.md):** In progress. Last verified at 21% on 1 December 2026; first four modules completed (including Network Reconnaissance and Nmap); Web Application Security Fundamentals — Walking An Application at 18%.
+- **[TryHackMe — Jr Penetration Tester](training/tryhackme-jr-penetration-tester.md):** In progress. Last verified at 27% on 2 December 2026; first five modules completed, including Web Application Security Fundamentals; Burp Suite: The Basics complete and Repeater at 10%.
 
 The Cyber Security 101 credential is a **learning-path completion certificate**, not the separate SEC1 professional certification.
 
