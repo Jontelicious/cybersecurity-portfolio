@@ -15,6 +15,8 @@ All work is presented as educational or personal technical experience, not profe
 | **[Firewall Policy Verification](firewall-verification/README.md)** | Python, nftables, network security testing | 14 passing live checks, four isolation timeouts corroborated by firewall counters, and no recorded failures in the documented test run. |
 | **[Linux Mint Security Assessment & Hardening](linux-hardening/README.md)** | Linux hardening, auditing, system integrity | Lynis hardening index improved from 70 to 76; selected audit and kernel settings verified. |
 | **[Debian RouterVM — Network Segmentation](router-vm/README.md)** | KVM/libvirt, routing, NAT, DHCP/DNS, nftables | Tested permitted connectivity and LAN3 isolation, including a reproducible firewall counter increase. |
+| **[RouterVM v2 — Alpine Network Security](projects/routervm-v2.md)** | Alpine Linux, KVM/libvirt, nftables, DHCP/DNS, controlled recovery | Seven-zone baseline documented; Study/Dev services and scoped host-reboot recovery verified. Separate validation-VM tests demonstrated counter-backed directional DROP enforcement. |
+| **[Fedora Portable Homelab](projects/portable-homelab.md)** | KVM/libvirt, LUKS2, BitLocker, UFW, firewalld, workload separation | Portable virtualization environment with selected encryption, routing and security controls verified; comprehensive isolation and restore testing remain incomplete. |
 | **[Cross-Agent Code Review](ai-agent-evaluation/README.md)** | Python, secure input handling, automated testing, AI-agent evaluation | Cross-review uncovered defects missed by initial passing tests; final independent verification recorded 20 passing tests. |
 
 Results describe the specific documented configurations and test runs. They do not establish comprehensive security assurance or imply that all subsequent configurations were tested.
@@ -119,7 +121,7 @@ Historical observations are labeled by environment and date. Successful individu
 
 ## Current work and limitations
 
-- RouterVM v2 requires further end-to-end segmentation and persistence verification.
+- RouterVM v2 has verified selected Study/Dev services, host-guard persistence and controlled recovery. Complete production seven-zone forwarding enforcement, additional recovery scenarios and independent backup restoration remain unverified.
 - Fedora portable security controls require additional negative-path testing and backup/restore validation.
 - Network monitoring and detection engineering remain [planned work](network-monitoring/README.md).
 - Historical RouterVM and Linux hardening results apply to their documented configurations and dates.
@@ -134,4 +136,4 @@ Security findings and exploitation results are reported only to the extent suppo
 
 ---
 
-**Recommended starting points:** [Firewall Verification](firewall-verification/README.md) · [Linux Hardening](linux-hardening/README.md) · [RouterVM](router-vm/README.md) · [Cross-Agent Code Review](ai-agent-evaluation/README.md)
+**Recommended starting points:** [Firewall Verification](firewall-verification/README.md) · [RouterVM v2](projects/routervm-v2.md) · [Linux Hardening](linux-hardening/README.md) · [Fedora Portable Homelab](projects/portable-homelab.md) · [Cross-Agent Code Review](ai-agent-evaluation/README.md)
