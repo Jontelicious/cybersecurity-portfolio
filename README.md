@@ -18,6 +18,7 @@ All work is presented as educational or personal technical experience, not profe
 | **[RouterVM v2 — Alpine Network Security](projects/routervm-v2.md)** | Alpine Linux, KVM/libvirt, nftables, DHCP/DNS, controlled recovery | Seven-zone baseline documented; Study/Dev services and scoped host-reboot recovery verified. Separate validation-VM tests demonstrated counter-backed directional DROP enforcement. |
 | **[Fedora Portable Homelab](projects/portable-homelab.md)** | KVM/libvirt, LUKS2, BitLocker, UFW, firewalld, workload separation | Portable virtualization environment with selected encryption, routing and security controls verified; comprehensive isolation and restore testing remain incomplete. |
 | **[Cross-Agent Code Review](ai-agent-evaluation/README.md)** | Python, secure input handling, automated testing, AI-agent evaluation | Cross-review uncovered defects missed by initial passing tests; final independent verification recorded 20 passing tests. |
+| **[TranscriptForge — Local-First Lecture Transcription](projects/transcriptforge.md)** | Python, local ASR, resumable processing, evidence reconciliation, llama.cpp | Processed a 137.6-minute lecture with provenance and uncertainty tracking; proposal-only local inference and synthetic tests documented. Recognition accuracy improvements on natural lectures remain unverified. |
 
 Results describe the specific documented configurations and test runs. They do not establish comprehensive security assurance or imply that all subsequent configurations were tested.
 
