@@ -25,7 +25,9 @@ This completion documents structured study and exposure to the topics and tools 
 
 I am applying these fundamentals in a virtualized KVM/QEMU homelab through Linux host security reviews, segmented Debian networks, nftables policy verification, and evidence-based documentation.
 
-I am continuing with **[TryHackMe Jr Penetration Tester](../training/tryhackme-jr-penetration-tester.md)**. The latest verified checkpoint is **17% overall completion on 11 November 2026**. Nmap Live Host Discovery is complete, while Nmap Basic Port Scans was 5% in progress at that checkpoint. The linked progress log records dated results and distinguishes confirmed completions from ongoing or unverified work.
+I am continuing with **[TryHackMe Jr Penetration Tester](../training/tryhackme-jr-penetration-tester.md)**. The latest documented checkpoint is **27% overall completion on 2 December 2026**, with the first five modules completed, including Web Application Security Fundamentals. Burp Suite: The Basics was completed, while Burp Suite: Repeater was 10% in progress.
+
+The linked progress log is the authoritative record of individual rooms, dated screenshots and subsequent progress. These figures are historical observations, not live TryHackMe data.
 
 ## Certificate evidence
 
