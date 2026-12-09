@@ -1,6 +1,6 @@
 # TryHackMe — Jr Penetration Tester (In progress)
 
-**Last verified progress: 27% · 2 December 2026**
+**Last verified progress: 31% · 9 December 2026**
 
 [TryHackMe profile](https://tryhackme.com/p/macfarlane.jonathan) · [Completed Cyber Security 101 learning path](../certifications/tryhackme-cyber-security-101.md)
 
@@ -8,7 +8,7 @@
 
 | Item | Status | Evidence date |
 | --- | --- | --- |
-| Overall Jr Penetration Tester learning path | **27% complete** | 2026-12-02 |
+| Overall Jr Penetration Tester learning path | **31% complete** | 2026-12-09 |
 | Start Your Cyber Security Journey | **Completed** | 2026-10-28; reconfirmed 2026-12-01 |
 | Offensive Security Intro | **Completed** | 2026-12-01 |
 | Defensive Security Intro | **Completed** | 2026-12-01 |
@@ -40,10 +40,16 @@
 | Web Server Attacks - I | **Completed** | 2026-12-02 |
 | Web Server Attacks - II | **Completed** | 2026-12-02 |
 | Topic Transition Recap (Web Application Security Fundamentals) | **Completed** | 2026-12-02 |
-| Burp Suite (module 6 of 18) | **In progress** | 2026-12-02 |
+| Burp Suite (module 6 of 18) | **Last observed in progress**; collapsed on 2026-12-09, completion not confirmed | 2026-12-02; 2026-12-09 |
 | Burp Suite: The Basics | **Completed** | 2026-12-02 |
-| Burp Suite: Repeater | **10% in progress** | 2026-12-02 |
+| Burp Suite: Repeater | **Last observed 10% in progress**; no newer room-level evidence | 2026-12-02 |
 | Burp Suite: Intruder / Other Modules / Extensions / Topic Rewind Recap | **Not confirmed complete** | 2026-12-02 |
+| Web Application Vulnerabilities I (module 7 of 18) | **Current module** | 2026-12-09 |
+| SQL Injection Introduction | **5% in progress**; displayed as up next | 2026-12-09 |
+| OWASP Top 10 2025: IAAA Failures | **Completed** | 2026-12-09 |
+| OWASP Top 10 2025: Application Design Flaws | **Completed** | 2026-12-09 |
+| OWASP Top 10 2025: Insecure Data Handling | **Completed** | 2026-12-09 |
+| Topic Transition Recap (OWASP Top 10 (2025)) | **Not confirmed complete**; no completion checkmark | 2026-12-09 |
 
 ## Progress history
 
@@ -58,9 +64,11 @@
 | 2026-12-01 | **21%** | Four preceding modules verified complete from supplementary expanded screenshots (16 rooms and four transition recaps); Walking An Application at 18% |
 | 2026-12-02 | **27%** | Web Application Security Fundamentals complete; Burp Suite: The Basics complete; Repeater at 10%; five modules, 22 rooms and five recaps verified cumulatively |
 
+| 2026-12-09 | **31%** | Three OWASP Top 10 (2025) rooms visibly complete; SQL Injection Introduction at 5%, current module 7 of 18; Burp Suite collapsed, so further completions remain unconfirmed |
+
 ## Next learning steps
 
-Continue **Burp Suite: Repeater**, focusing on controlled HTTP request modification and response comparison in authorized labs, then proceed to Intruder. Screenshots dated December 1 and 2 confirm completion of the first five modules and Burp Suite: The Basics. Exact completion dates of newly verified rooms are unknown; previous observations remain in the history. Homelab practice is documented separately from TryHackMe room completion.
+Continue **SQL Injection Introduction** (5%) in **Web Application Vulnerabilities I**, module 7 of 18, practising only in authorized labs. The December 9 screenshots show completion checkmarks for the three named OWASP Top 10 (2025) rooms, but not its Topic Transition Recap; whole-module completion is therefore not claimed. Burp Suite is collapsed, so advancing to module 7 does not establish completion of every Burp Suite room or recap. The Intro to Web Hacking achievement indicator is 2/4, separate from the 31% path progress. Exact completion dates of newly verified rooms are unknown; earlier observations remain in the history. Homelab practice is documented separately from TryHackMe room completion.
 
 ## Evidence and reporting boundaries
 
