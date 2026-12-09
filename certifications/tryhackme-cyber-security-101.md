@@ -25,7 +25,7 @@ This completion documents structured study and exposure to the topics and tools 
 
 I am applying these fundamentals in a virtualized KVM/QEMU homelab through Linux host security reviews, segmented Debian networks, nftables policy verification, and evidence-based documentation.
 
-I am continuing with **[TryHackMe Jr Penetration Tester](../training/tryhackme-jr-penetration-tester.md)**. The latest documented checkpoint is **31% overall completion on 9 December 2026**, with three OWASP Top 10 (2025) rooms newly verified complete: IAAA Failures, Application Design Flaws and Insecure Data Handling. The current room is SQL Injection Introduction (5%), in module 7 of 18. The OWASP recap and further Burp Suite completions remain unconfirmed.
+I am continuing with **[TryHackMe Jr Penetration Tester](../training/tryhackme-jr-penetration-tester.md)**. The latest documented checkpoint is **31% overall completion on 9 December 2026**, with three OWASP Top 10 (2025) rooms newly verified complete: IAAA Failures, Application Design Flaws and Insecure Data Handling. The current room is SQL Injection Introduction (5%), in module 7 of 18. A supplementary expanded screenshot confirms the entire Burp Suite module complete, including all five rooms and its recap. The OWASP recap remains unconfirmed.
 
 The linked progress log is the authoritative record of individual rooms, dated screenshots and subsequent progress. These figures are historical observations, not live TryHackMe data.
 
