@@ -40,10 +40,13 @@
 | Web Server Attacks - I | **Completed** | 2026-12-02 |
 | Web Server Attacks - II | **Completed** | 2026-12-02 |
 | Topic Transition Recap (Web Application Security Fundamentals) | **Completed** | 2026-12-02 |
-| Burp Suite (module 6 of 18) | **Last observed in progress**; collapsed on 2026-12-09, completion not confirmed | 2026-12-02; 2026-12-09 |
+| Burp Suite (module 6 of 18) | **Completed**; all five rooms and recap verified | 2026-12-09 |
 | Burp Suite: The Basics | **Completed** | 2026-12-02 |
-| Burp Suite: Repeater | **Last observed 10% in progress**; no newer room-level evidence | 2026-12-02 |
-| Burp Suite: Intruder / Other Modules / Extensions / Topic Rewind Recap | **Not confirmed complete** | 2026-12-02 |
+| Burp Suite: Repeater | **Completed** | 2026-12-09 |
+| Burp Suite: Intruder | **Completed** | 2026-12-09 |
+| Burp Suite: Other Modules | **Completed** | 2026-12-09 |
+| Burp Suite: Extensions | **Completed** | 2026-12-09 |
+| Topic Transition Recap (Burp Suite) | **Completed** | 2026-12-09 |
 | Web Application Vulnerabilities I (module 7 of 18) | **Current module** | 2026-12-09 |
 | SQL Injection Introduction | **5% in progress**; displayed as up next | 2026-12-09 |
 | OWASP Top 10 2025: IAAA Failures | **Completed** | 2026-12-09 |
@@ -63,12 +66,11 @@
 | 2026-11-11 | **17%** | Nmap Live Host Discovery complete; Nmap Basic Port Scans at 5%; other Nmap rooms not verified complete |
 | 2026-12-01 | **21%** | Four preceding modules verified complete from supplementary expanded screenshots (16 rooms and four transition recaps); Walking An Application at 18% |
 | 2026-12-02 | **27%** | Web Application Security Fundamentals complete; Burp Suite: The Basics complete; Repeater at 10%; five modules, 22 rooms and five recaps verified cumulatively |
-
-| 2026-12-09 | **31%** | Three OWASP Top 10 (2025) rooms visibly complete; SQL Injection Introduction at 5%, current module 7 of 18; Burp Suite collapsed, so further completions remain unconfirmed |
+| 2026-12-09 | **31%** | Three OWASP Top 10 (2025) rooms visibly complete; supplementary expanded screenshot confirms all five Burp Suite rooms and its recap complete. SQL Injection Introduction at 5%, current module 7 of 18. Cumulative verified: six completed modules, 29 rooms and six recaps |
 
 ## Next learning steps
 
-Continue **SQL Injection Introduction** (5%) in **Web Application Vulnerabilities I**, module 7 of 18, practising only in authorized labs. The December 9 screenshots show completion checkmarks for the three named OWASP Top 10 (2025) rooms, but not its Topic Transition Recap; whole-module completion is therefore not claimed. Burp Suite is collapsed, so advancing to module 7 does not establish completion of every Burp Suite room or recap. The Intro to Web Hacking achievement indicator is 2/4, separate from the 31% path progress. Exact completion dates of newly verified rooms are unknown; earlier observations remain in the history. Homelab practice is documented separately from TryHackMe room completion.
+Continue **SQL Injection Introduction** (5%) in **Web Application Vulnerabilities I**, module 7 of 18, practising only in authorized labs. The December 9 screenshots show completion checkmarks for the three named OWASP Top 10 (2025) rooms, but not its Topic Transition Recap; whole-module completion is therefore not claimed. A supplementary expanded screenshot dated December 9 confirms completion of Burp Suite: The Basics, Repeater, Intruder, Other Modules, Extensions and Topic Transition Recap. The Intro to Web Hacking achievement indicator is 2/4, separate from the 31% path progress. Exact completion dates of newly verified rooms are unknown; earlier observations remain in the history. Homelab practice is documented separately from TryHackMe room completion.
 
 ## Evidence and reporting boundaries
 
