@@ -74,4 +74,4 @@ Continue **SQL Injection Introduction** (5%) in **Web Application Vulnerabilitie
 
 ## Evidence and reporting boundaries
 
-These entries reflect learner-supplied TryHackMe screenshots recorded in the [Notion Jr Penetration Tester learning-path tracker](https://app.notion.com/p/401fd2d660c6819eb0bbdbda62b84b22?pvs=204). Completion is reported only where explicitly confirmed. Percentages are point-in-time observations, not live data. The Notion tracker is the current detailed progress log; this public page is a dated portfolio summary, without private lab access details.
+These entries reflect learner-supplied TryHackMe screenshots recorded in a separate study tracker. Completion is reported only where explicitly confirmed. Percentages are point-in-time observations, not live data. This public page is a dated portfolio summary, without private lab access details.
