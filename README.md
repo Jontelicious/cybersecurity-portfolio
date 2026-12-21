@@ -4,22 +4,27 @@
 
 This repository documents selected work from my cybersecurity studies and independent homelab projects. My focus is on implementing security controls, testing whether they behave as intended, and documenting both the results and their limitations.
 
-The projects include Linux host hardening, virtualized network security, firewall verification, Python tooling and controlled AI-assisted software engineering experiments.
+**Start here:** [Firewall Policy Verification](firewall-verification/README.md) · [RouterVM v2](projects/routervm-v2.md) · [Linux Hardening](linux-hardening/README.md)
 
 All work is presented as educational or personal technical experience, not professional employment.
 
-## Featured projects
+## Featured cybersecurity work
 
 | Project | Technical focus | Documented results |
 | --- | --- | --- |
 | **[Firewall Policy Verification](firewall-verification/README.md)** | Python, nftables, network security testing | 14 passing live checks, four isolation timeouts corroborated by firewall counters, and no recorded failures in the documented test run. |
-| **[Linux Mint Security Assessment & Hardening](linux-hardening/README.md)** | Linux hardening, auditing, system integrity | Lynis hardening index improved from 70 to 76; selected audit and kernel settings verified. |
-| **[Debian RouterVM — Network Segmentation](router-vm/README.md)** | KVM/libvirt, routing, NAT, DHCP/DNS, nftables | Tested permitted connectivity and LAN3 isolation, including a reproducible firewall counter increase. |
 | **[RouterVM v2 — Alpine Network Security](projects/routervm-v2.md)** | Alpine Linux, KVM/libvirt, nftables, DHCP/DNS, controlled recovery | Seven-zone baseline documented; Study/Dev services and scoped host-reboot recovery verified. Separate validation-VM tests demonstrated counter-backed directional DROP enforcement. |
+| **[Linux Mint Security Assessment & Hardening](linux-hardening/README.md)** | Linux hardening, auditing, system integrity | Lynis hardening index improved from 70 to 76; selected audit and kernel settings verified. |
 | **[Fedora Portable Homelab](projects/portable-homelab.md)** | KVM/libvirt, LUKS2, BitLocker, UFW, firewalld, workload separation | Portable virtualization environment with selected encryption, routing and security controls verified; comprehensive isolation and restore testing remain incomplete. |
+
+**Historical networking case study:** [Debian RouterVM — Network Segmentation](router-vm/README.md) — routing, NAT, DHCP/DNS and nftables; permitted connectivity and LAN3 isolation tested, including a reproducible firewall counter increase. This is separate from RouterVM v2.
+
+## Software and engineering projects
+
+| Project | Technical focus | Documented results |
+| --- | --- | --- |
 | **[Cross-Agent Code Review](ai-agent-evaluation/README.md)** | Python, secure input handling, automated testing, AI-agent evaluation | Cross-review uncovered defects missed by initial passing tests; final independent verification recorded 20 passing tests. |
 | **[TranscriptForge — Local-First Lecture Transcription](projects/transcriptforge.md)** | Python, local ASR, resumable processing, evidence reconciliation, llama.cpp | Processed a 137.6-minute lecture with provenance and uncertainty tracking; proposal-only local inference and synthetic tests documented. Recognition accuracy improvements on natural lectures remain unverified. |
-
 | **[Bastion for Herdr — Community Edition](projects/herdr-bastion.md)** | JavaScript, Linux desktop customization, secure development practices, AI-assisted review | Public v1.0.0; five reported passing regression suites, live Mint verification and guarded Git fallback. Remote and Fedora compatibility remain unverified. |
 
 Results describe the specific documented configurations and test runs. They do not establish comprehensive security assurance or imply that all subsequent configurations were tested.
@@ -58,38 +63,12 @@ Host storage encryption, virtual networking, guest security controls and isolati
 
 **The Fedora environment does not replace the Linux Mint deployment.** Each host has independent configurations, storage, networks and verification requirements.
 
-## Software engineering and security testing
-
-### Firewall verification
-
-I developed a repeatable Python-based checker for selected network security requirements, alongside a test matrix and dated observations from virtual machines.
-
-The documented work includes:
-
-- Positive and negative connectivity tests.
-- Firewall counter correlation.
-- DNS, HTTPS, DHCP and NAT checks.
-- Automated tests for checker behavior.
-- Explicit interpretation of inconclusive observations.
-
-[Explore the implementation and evidence](firewall-verification/README.md)
-
-### AI-assisted code review
-
-I evaluated reusable coding-agent Skills through a controlled offline development exercise using Codex and OpenCode.
-
-The agents independently developed Python utilities for processing synthetic Nmap XML, performed reciprocal code reviews and applied targeted corrections.
-
-The evaluation demonstrated how passing tests can coexist with defects and why independent review, negative testing and cross-runtime verification matter.
-
-[Read the evaluation](ai-agent-evaluation/README.md)
-
 ## Education and learning
 
 I am studying cybersecurity and penetration testing in Sweden. The repository documents practical work alongside structured training.
 
 - **[TryHackMe — Cyber Security 101](certifications/tryhackme-cyber-security-101.md):** Completed on 22 October 2026, with 45 hours and 23 minutes recorded on the completion certificate.
-- **[TryHackMe — Jr Penetration Tester](training/tryhackme-jr-penetration-tester.md):** In progress. Last verified at 31% on 9 December 2026; Burp Suite module complete (all five rooms and recap), plus three OWASP Top 10 (2025) rooms newly verified complete: IAAA Failures, Application Design Flaws and Insecure Data Handling. Current room: SQL Injection Introduction (5%), module 7 of 18.
+- **[TryHackMe — Jr Penetration Tester](training/tryhackme-jr-penetration-tester.md):** In progress; last verified at 31% on 9 December 2026. See the dated training record for completed modules, individual rooms and subsequent checkpoints.
 
 The Cyber Security 101 credential is a **learning-path completion certificate**, not the separate SEC1 professional certification.
 
@@ -136,7 +115,3 @@ The work documented here was performed in personal environments or within author
 This repository is intended to contain selected, sanitized technical documentation. Credentials, private keys, recovery information, confidential school-lab material and unreviewed operational evidence are excluded from intended publication.
 
 Security findings and exploitation results are reported only to the extent supported by the available evidence.
-
----
-
-**Recommended starting points:** [Firewall Verification](firewall-verification/README.md) · [RouterVM v2](projects/routervm-v2.md) · [Linux Hardening](linux-hardening/README.md) · [Fedora Portable Homelab](projects/portable-homelab.md) · [Cross-Agent Code Review](ai-agent-evaluation/README.md)
