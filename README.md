@@ -23,6 +23,7 @@ All work is presented as educational or personal technical experience, not profe
 
 | Project | Technical focus | Documented results |
 | --- | --- | --- |
+| **[APIWeave — API & Web Data Inspection Toolkit](https://github.com/Jontelicious/apiweave)** | Python CLI, HTTP and OpenAPI inspection, offline JSON comparison | Public v1.8.1 release with synthetic examples. The release notes record 151 passing regression tests and an isolated wheel build and installation check. |
 | **[Cross-Agent Code Review](ai-agent-evaluation/README.md)** | Python, secure input handling, automated testing, AI-agent evaluation | Cross-review uncovered defects missed by initial passing tests; final independent verification recorded 20 passing tests. |
 | **[TranscriptForge — Local-First Lecture Transcription](projects/transcriptforge.md)** | Python, local ASR, resumable processing, evidence reconciliation, llama.cpp | Processed a 137.6-minute lecture with provenance and uncertainty tracking; proposal-only local inference and synthetic tests documented. Recognition accuracy improvements on natural lectures remain unverified. |
 | **[Bastion for Herdr — Community Edition](projects/herdr-bastion.md)** | JavaScript, Linux desktop customization, secure development practices, AI-assisted review | Public v1.0.0; five reported passing regression suites, live Mint verification and guarded Git fallback. Remote and Fedora compatibility remain unverified. |
