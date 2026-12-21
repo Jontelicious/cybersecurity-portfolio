@@ -70,7 +70,7 @@ To test reachability, use controlled ICMP or other authorized traffic from the r
 - [x] Fresh Client2 → AgentVM IPv4 TCP/22 denial probe recorded on 2026-10-19, with corroborating router counters and path-specific journal evidence in the logging retest
 - [ ] Broader TCP/UDP and stateful traffic checks where needed
 - [ ] Full startup/persistence validation for DHCP, DNS, nftables and guest routing
-- [ ] Review all images and tracked configuration text before public release
+- [x] Review all images and tracked configuration text before public release — completed 2026-12-21 as a disclosure review of the committed portfolio material; the terminal account identifier in `evidence/network-routes-firewall.png` was redacted for public presentation. Not a comprehensive historical secret scan or live infrastructure assessment.
 
 ## Publication hygiene
 
